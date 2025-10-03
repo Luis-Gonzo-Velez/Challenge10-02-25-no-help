@@ -1,0 +1,149 @@
+/* SPACING SYSTEM (px)
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+FONT SIZE SYSTEM (px)
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98 */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: zain;
+}
+
+h1 {
+  text-align: center;
+  color: #343a40;
+}
+
+/* Style the header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #495057;
+  padding: 30px;
+  text-align: center;
+  font-size: 20px;
+  color: #e9ecef;
+  max-height: 30px;
+}
+.header a {
+  text-decoration: none;
+  color: #e9ecef;
+  padding: 5px;
+  font-size: 16px;
+}
+
+/* Header hover: change background smoothly when hovering the header area */
+.header {
+  transition: background-color 200ms ease;
+}
+.header:hover {
+  background-color: #343a40; /* slightly darker on hover */
+}
+
+/* Nav link hover + focus: subtle lift and color change for affordance */
+.header a {
+  transition: color 150ms ease, transform 150ms ease;
+  display: inline-block; /* allow transform to work reliably */
+}
+.header a:hover,
+.header a:focus {
+  color: #ffd166; /* accent color on hover */
+  transform: translateY(-2px);
+  outline: none;
+}
+.header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Create three equal columns that floats next to each other */
+.site {
+  float: left;
+  width: 60%;
+  padding: 5px;
+  height: 300px;
+  color: #343a40;
+  margin-bottom: 5px;
+  /* background-color: #343a40; */
+}
+.site h2 {
+  font-size: 30px;
+}
+.sidebar {
+  float: left;
+  width: 40%;
+  padding: 10px;
+  height: 300px;
+  color: #343a40;
+  margin-bottom: 5px;
+  /* background-color: #868e96; */
+}
+.sidebar h2 {
+  font-size: 30px;
+  padding-left: 10px;
+  margin-bottom: 5px;
+}
+.sidebar a {
+  list-style-type: none;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* VERTICAL NAV */
+.vertical-nav {
+  display: flex;
+  flex-direction: column;
+}
+.vertical-nav a {
+  text-decoration: none;
+  color: #343a40;
+  padding: 10px;
+}
+.vertical-nav a:hover,
+a:focus {
+  color: #ffd166; /* accent color on hover */
+  transform: translateY(-2px);
+  outline: none;
+  text-decoration: underline;
+
+  /* background-color: #ffd166; */
+}
+/* Style the footer */
+.footer {
+  background-color: #495057;
+  text-align: center;
+  color: #e9ecef;
+  font-size: 16px;
+  height: 40px;
+}
+/* Responsive layout - makes the three columns stack on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  .site {
+    width: 100%;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}
+
+/* TEXT SIZE */
+.site p {
+  font-size: 20px;
+  line-height: 16px;
+}
+.sidebar a {
+  font-size: 20px;
+}
+
+/* VIEWPORT */
+.row {
+  height: 38rem;
+}
